@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wave 1 — Everyday Life Apps (44 free offline apps)</title>
+<meta name="description" content="44 free, private, offline everyday-life apps. One HTML file each, MIT licence.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f6f4ef;color:#1c1e26}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 16px 64px}
+h1{font-size:clamp(2rem,6vw,3.2rem);margin:.1em 0;letter-spacing:-.02em}
+.sub{color:#5d6274;max-width:680px;font-size:1.05rem}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+input,select{padding:12px 14px;border:1px solid #ddd6c4;border-radius:12px;font:inherit;background:#fff;min-height:48px}
+input{flex:1 1 260px}:focus-visible{outline:3px solid #0f766e;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e6e0cf;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.swatch{height:92px;display:grid;place-items:center}.swatch span{font-size:2.6rem;filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}
+.body{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.fam{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#8a7f5c}
+h2{margin:0;font-size:1.15rem}p{margin:0;color:#454a5c}.tool{font-size:.86rem;color:#7a7f92}
+.open{margin-top:auto;padding-top:10px;font-weight:800;color:#0f766e;text-decoration:none}
+.empty{display:none;text-align:center;color:#5d6274;padding:40px}
+footer{color:#5d6274;margin-top:36px;font-size:.92rem}
+</style></head><body><div class="wrap">
+<div style="font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;color:#0f766e">Free · Offline · Private · MIT</div>
+<h1>Wave 1 — Everyday Life</h1>
+<p class="sub">44 standalone apps for money, food, health, home, family, transport and learning.
+Each is a single HTML file: open it from disk (<code>file://</code>), no account, no tracking, your data stays in your browser.
+Export JSON from any app as a backup.</p>
+<div class="toolbar" role="search">
+<input id="q" type="search" placeholder="Search apps… (budget, sleep, bike…)" aria-label="Search apps">
+<select id="fam" aria-label="Filter by family"><option>All families</option><option>Digital life</option><option>Documents</option><option>Family</option><option>Food</option><option>Health & habits</option><option>Home</option><option>Home & energy</option><option>Learning</option><option>Money</option><option>Productivity</option><option>Security</option><option>Sport</option><option>Transport</option><option>Travel</option><option>Weather</option></select>
+<span id="count" aria-live="polite" style="align-self:center;font-weight:700"></span></div>
+<div class="grid" id="grid">
+<article class="card" data-name="envelope budget give every euro a job with cash-envelope budgets, overspend alerts and a 50/30/20 planner." data-family="Money">
+ <div class="swatch" style="background:linear-gradient(135deg,#0f766e,#65a30d)"><span>✉️</span></div>
+ <div class="body"><div class="fam">Money · #01</div><h2>Envelope Budget</h2>
+ <p>Give every euro a job with cash-envelope budgets, overspend alerts and a 50/30/20 planner.</p><p class="tool">Studio: 50 / 30 / 20 allocator</p>
+ <a class="open" href="apps/01-envelope-budget.html">Open app →</a></div></article>
+<article class="card" data-name="smart grocery list a shopping list grouped by aisle with unit-price comparison so the bigger pack only wins when it should." data-family="Food">
+ <div class="swatch" style="background:linear-gradient(135deg,#15803d,#f59e0b)"><span>🛒</span></div>
+ <div class="body"><div class="fam">Food · #02</div><h2>Smart Grocery List</h2>
+ <p>A shopping list grouped by aisle with unit-price comparison so the bigger pack only wins when it should.</p><p class="tool">Studio: Unit-price duel</p>
+ <a class="open" href="apps/02-smart-grocery.html">Open app →</a></div></article>
+<article class="card" data-name="meal week planner plan the week of dinners, see cost and calories per portion, and turn it into a shopping run." data-family="Food">
+ <div class="swatch" style="background:linear-gradient(135deg,#c2410c,#eab308)"><span>🍲</span></div>
+ <div class="body"><div class="fam">Food · #03</div><h2>Meal Week Planner</h2>
+ <p>Plan the week of dinners, see cost and calories per portion, and turn it into a shopping run.</p><p class="tool">Studio: Portion scaler</p>
+ <a class="open" href="apps/03-meal-week.html">Open app →</a></div></article>
+<article class="card" data-name="pantry fefo first-expired, first-out pantry stock with expiry countdowns so food gets eaten, not binned." data-family="Food">
+ <div class="swatch" style="background:linear-gradient(135deg,#92400e,#16a34a)"><span>🥫</span></div>
+ <div class="body"><div class="fam">Food · #04</div><h2>Pantry FEFO</h2>
+ <p>First-expired, first-out pantry stock with expiry countdowns so food gets eaten, not binned.</p><p class="tool">Studio: Waste-risk check</p>
+ <a class="open" href="apps/04-pantry-fefo.html">Open app →</a></div></article>
+<article class="card" data-name="recipe box your tested recipes with timings, ratings and a cooking-time budget for busy evenings." data-family="Food">
+ <div class="swatch" style="background:linear-gradient(135deg,#9d174d,#f97316)"><span>📖</span></div>
+ <div class="body"><div class="fam">Food · #05</div><h2>Recipe Box</h2>
+ <p>Your tested recipes with timings, ratings and a cooking-time budget for busy evenings.</p><p class="tool">Studio: Evening time budget</p>
+ <a class="open" href="apps/05-recipe-box.html">Open app →</a></div></article>
+<article class="card" data-name="eisenhower day sort tasks by urgent × important, score your day, and protect the important-not-urgent quadrant." data-family="Productivity">
+ <div class="swatch" style="background:linear-gradient(135deg,#1d4ed8,#06b6d4)"><span>🧭</span></div>
+ <div class="body"><div class="fam">Productivity · #06</div><h2>Eisenhower Day</h2>
+ <p>Sort tasks by urgent × important, score your day, and protect the important-not-urgent quadrant.</p><p class="tool">Studio: Day capacity check</p>
+ <a class="open" href="apps/06-eisenhower-day.html">Open app →</a></div></article>
+<article class="card" data-name="focus timer log pomodoro-style focus sessions with a real countdown, interruption tracking and weekly deep-work totals." data-family="Productivity">
+ <div class="swatch" style="background:linear-gradient(135deg,#6d28d9,#ec4899)"><span>⏱️</span></div>
+ <div class="body"><div class="fam">Productivity · #07</div><h2>Focus Timer Log</h2>
+ <p>Pomodoro-style focus sessions with a real countdown, interruption tracking and weekly deep-work totals.</p><p class="tool">Studio: Start a focus block</p>
+ <a class="open" href="apps/07-focus-timer.html">Open app →</a></div></article>
+<article class="card" data-name="habit stack anchor new habits to existing cues, track streaks, and see the two-minute version for hard days." data-family="Health & habits">
+ <div class="swatch" style="background:linear-gradient(135deg,#059669,#84cc16)"><span>🌱</span></div>
+ <div class="body"><div class="fam">Health & habits · #08</div><h2>Habit Stack</h2>
+ <p>Anchor new habits to existing cues, track streaks, and see the two-minute version for hard days.</p><p class="tool">Studio: Tiny-habit designer</p>
+ <a class="open" href="apps/08-habit-stack.html">Open app →</a></div></article>
+<article class="card" data-name="sleep log log bed and wake times, spot your sleep debt, and plan wake-ups at the end of a sleep cycle." data-family="Health & habits">
+ <div class="swatch" style="background:linear-gradient(135deg,#312e81,#818cf8)"><span>🌙</span></div>
+ <div class="body"><div class="fam">Health & habits · #09</div><h2>Sleep Log</h2>
+ <p>Log bed and wake times, spot your sleep debt, and plan wake-ups at the end of a sleep cycle.</p><p class="tool">Studio: Sleep-cycle wake planner</p>
+ <a class="open" href="apps/09-sleep-log.html">Open app →</a></div></article>
+<article class="card" data-name="workout log log sets, reps and load; track training volume and estimated one-rep max without an account." data-family="Sport">
+ <div class="swatch" style="background:linear-gradient(135deg,#b91c1c,#f97316)"><span>🏋️</span></div>
+ <div class="body"><div class="fam">Sport · #10</div><h2>Workout Log</h2>
+ <p>Log sets, reps and load; track training volume and estimated one-rep max without an account.</p><p class="tool">Studio: 1RM & volume calculator</p>
+ <a class="open" href="apps/10-workout-log.html">Open app →</a></div></article>
+<article class="card" data-name="run pace studio log runs, compare paces, and build even-split plans for 5k to marathon." data-family="Sport">
+ <div class="swatch" style="background:linear-gradient(135deg,#0369a1,#22d3ee)"><span>👟</span></div>
+ <div class="body"><div class="fam">Sport · #11</div><h2>Run Pace Studio</h2>
+ <p>Log runs, compare paces, and build even-split plans for 5K to marathon.</p><p class="tool">Studio: Split planner</p>
+ <a class="open" href="apps/11-run-pace.html">Open app →</a></div></article>
+<article class="card" data-name="hydration tracker a calm water tracker with a goal sized to your body and activity — no nagging, just a clear daily bar." data-family="Health & habits">
+ <div class="swatch" style="background:linear-gradient(135deg,#0284c7,#38bdf8)"><span>💧</span></div>
+ <div class="body"><div class="fam">Health & habits · #12</div><h2>Hydration Tracker</h2>
+ <p>A calm water tracker with a goal sized to your body and activity — no nagging, just a clear daily bar.</p><p class="tool">Studio: Personal goal estimator</p>
+ <a class="open" href="apps/12-hydration.html">Open app →</a></div></article>
+<article class="card" data-name="medication reminders a private reminder log for doses and refills. no diagnosis, no advice — just your schedule, remembered." data-family="Health & habits">
+ <div class="swatch" style="background:linear-gradient(135deg,#0e7490,#2dd4bf)"><span>💊</span></div>
+ <div class="body"><div class="fam">Health & habits · #13</div><h2>Medication Reminders</h2>
+ <p>A private reminder log for doses and refills. No diagnosis, no advice — just your schedule, remembered.</p><p class="tool">Studio: Refill date calculator</p>
+ <a class="open" href="apps/13-med-reminders.html">Open app →</a></div></article>
+<article class="card" data-name="mood & energy journal two numbers a day — mood and energy — to notice patterns with sleep, work and weekends." data-family="Health & habits">
+ <div class="swatch" style="background:linear-gradient(135deg,#d97706,#facc15)"><span>🌤️</span></div>
+ <div class="body"><div class="fam">Health & habits · #14</div><h2>Mood & Energy Journal</h2>
+ <p>Two numbers a day — mood and energy — to notice patterns with sleep, work and weekends.</p><p class="tool">Studio: Pattern spotter</p>
+ <a class="open" href="apps/14-mood-energy.html">Open app →</a></div></article>
+<article class="card" data-name="home maintenance boiler, filters, gutters, alarms: every recurring home job with its next due date and yearly cost." data-family="Home">
+ <div class="swatch" style="background:linear-gradient(135deg,#57534e,#f59e0b)"><span>🔧</span></div>
+ <div class="body"><div class="fam">Home · #15</div><h2>Home Maintenance</h2>
+ <p>Boiler, filters, gutters, alarms: every recurring home job with its next due date and yearly cost.</p><p class="tool">Studio: Annualised cost</p>
+ <a class="open" href="apps/15-home-maintenance.html">Open app →</a></div></article>
+<article class="card" data-name="cleaning rota fair, rotating housework: zones, minutes, and a rota generator that shares the load evenly." data-family="Home">
+ <div class="swatch" style="background:linear-gradient(135deg,#0891b2,#a3e635)"><span>🧹</span></div>
+ <div class="body"><div class="fam">Home · #16</div><h2>Cleaning Rota</h2>
+ <p>Fair, rotating housework: zones, minutes, and a rota generator that shares the load evenly.</p><p class="tool">Studio: Fair rota generator</p>
+ <a class="open" href="apps/16-cleaning-rota.html">Open app →</a></div></article>
+<article class="card" data-name="energy bill estimator see what each appliance really costs per month and find the silent standby drains." data-family="Home & energy">
+ <div class="swatch" style="background:linear-gradient(135deg,#ca8a04,#f97316)"><span>⚡</span></div>
+ <div class="body"><div class="fam">Home & energy · #17</div><h2>Energy Bill Estimator</h2>
+ <p>See what each appliance really costs per month and find the silent standby drains.</p><p class="tool">Studio: Appliance cost calculator</p>
+ <a class="open" href="apps/17-energy-bill.html">Open app →</a></div></article>
+<article class="card" data-name="carbon footprint a transparent, factor-based estimate of your footprint — every coefficient shown, nothing hidden." data-family="Home & energy">
+ <div class="swatch" style="background:linear-gradient(135deg,#166534,#4ade80)"><span>🌍</span></div>
+ <div class="body"><div class="fam">Home & energy · #18</div><h2>Carbon Footprint</h2>
+ <p>A transparent, factor-based estimate of your footprint — every coefficient shown, nothing hidden.</p><p class="tool">Studio: Trip emissions comparator</p>
+ <a class="open" href="apps/18-carbon-footprint.html">Open app →</a></div></article>
+<article class="card" data-name="commute comparator time, money and co₂ for every way to get there — including the value of your own minutes." data-family="Transport">
+ <div class="swatch" style="background:linear-gradient(135deg,#0f766e,#38bdf8)"><span>🚲</span></div>
+ <div class="body"><div class="fam">Transport · #19</div><h2>Commute Comparator</h2>
+ <p>Time, money and CO₂ for every way to get there — including the value of your own minutes.</p><p class="tool">Studio: True cost of a commute</p>
+ <a class="open" href="apps/19-commute-compare.html">Open app →</a></div></article>
+<article class="card" data-name="fuel & ev trip petrol, diesel or electrons: cost per 100 km, trip budgets and charging stops, side by side." data-family="Transport">
+ <div class="swatch" style="background:linear-gradient(135deg,#7c2d12,#fb923c)"><span>⛽</span></div>
+ <div class="body"><div class="fam">Transport · #20</div><h2>Fuel & EV Trip</h2>
+ <p>Petrol, diesel or electrons: cost per 100 km, trip budgets and charging stops, side by side.</p><p class="tool">Studio: Cost per 100 km</p>
+ <a class="open" href="apps/20-fuel-ev-trip.html">Open app →</a></div></article>
+<article class="card" data-name="family planner shared family plans with who-is-in, budgets and countdowns — no group-chat archaeology." data-family="Family">
+ <div class="swatch" style="background:linear-gradient(135deg,#be185d,#f59e0b)"><span>👨‍👩‍👧</span></div>
+ <div class="body"><div class="fam">Family · #21</div><h2>Family Planner</h2>
+ <p>Shared family plans with who-is-in, budgets and countdowns — no group-chat archaeology.</p><p class="tool">Studio: Cost per person splitter</p>
+ <a class="open" href="apps/21-family-planner.html">Open app →</a></div></article>
+<article class="card" data-name="pocket money ledger allowance, chores and savings goals for kids — transparent, encouraging, and maths they can check." data-family="Family">
+ <div class="swatch" style="background:linear-gradient(135deg,#a21caf,#f472b6)"><span>🐷</span></div>
+ <div class="body"><div class="fam">Family · #22</div><h2>Pocket Money Ledger</h2>
+ <p>Allowance, chores and savings goals for kids — transparent, encouraging, and maths they can check.</p><p class="tool">Studio: Goal countdown</p>
+ <a class="open" href="apps/22-pocket-money.html">Open app →</a></div></article>
+<article class="card" data-name="documents & renewals passports, licences, warranties, contracts: expiry radar so renewals never ambush you." data-family="Documents">
+ <div class="swatch" style="background:linear-gradient(135deg,#334155,#0ea5e9)"><span>🗂️</span></div>
+ <div class="body"><div class="fam">Documents · #23</div><h2>Documents & Renewals</h2>
+ <p>Passports, licences, warranties, contracts: expiry radar so renewals never ambush you.</p><p class="tool">Studio: Renewal lead-time planner</p>
+ <a class="open" href="apps/23-documents-renewals.html">Open app →</a></div></article>
+<article class="card" data-name="local password vault aes-gcm encrypted in your browser with webcrypto. no server, no account — your master password never leaves this tab." data-family="Security">
+ <div class="swatch" style="background:linear-gradient(135deg,#111827,#10b981)"><span>🔐</span></div>
+ <div class="body"><div class="fam">Security · #24</div><h2>Local Password Vault</h2>
+ <p>AES-GCM encrypted in your browser with WebCrypto. No server, no account — your master password never leaves this tab.</p><p class="tool">Studio: Password generator</p>
+ <a class="open" href="apps/24-password-vault.html">Open app →</a></div></article>
+<article class="card" data-name="weather day planner optional free open-meteo forecast (no key) plus a manual fallback — plan the day, score the outing." data-family="Weather">
+ <div class="swatch" style="background:linear-gradient(135deg,#0369a1,#facc15)"><span>🌦️</span></div>
+ <div class="body"><div class="fam">Weather · #25</div><h2>Weather Day Planner</h2>
+ <p>Optional free Open-Meteo forecast (no key) plus a manual fallback — plan the day, score the outing.</p><p class="tool">Studio: Forecast & outing score</p>
+ <a class="open" href="apps/25-weather-planner.html">Open app →</a></div></article>
+<article class="card" data-name="packing list generator trip-aware packing: quantities scale with days, weather and laundry access." data-family="Travel">
+ <div class="swatch" style="background:linear-gradient(135deg,#7c3aed,#06b6d4)"><span>🧳</span></div>
+ <div class="body"><div class="fam">Travel · #26</div><h2>Packing List Generator</h2>
+ <p>Trip-aware packing: quantities scale with days, weather and laundry access.</p><p class="tool">Studio: Quantity calculator</p>
+ <a class="open" href="apps/26-packing-list.html">Open app →</a></div></article>
+<article class="card" data-name="gift planner never panic-buy again: gift ideas, budgets and occasions tracked all year." data-family="Family">
+ <div class="swatch" style="background:linear-gradient(135deg,#db2777,#8b5cf6)"><span>🎁</span></div>
+ <div class="body"><div class="fam">Family · #27</div><h2>Gift Planner</h2>
+ <p>Never panic-buy again: gift ideas, budgets and occasions tracked all year.</p><p class="tool">Studio: Yearly gift budget</p>
+ <a class="open" href="apps/27-gift-planner.html">Open app →</a></div></article>
+<article class="card" data-name="subscription tracker every recurring payment annualised, with renewal radar and a cancel-candidate score." data-family="Money">
+ <div class="swatch" style="background:linear-gradient(135deg,#4f46e5,#06b6d4)"><span>🔁</span></div>
+ <div class="body"><div class="fam">Money · #28</div><h2>Subscription Tracker</h2>
+ <p>Every recurring payment annualised, with renewal radar and a cancel-candidate score.</p><p class="tool">Studio: Cost-per-use check</p>
+ <a class="open" href="apps/28-subscriptions.html">Open app →</a></div></article>
+<article class="card" data-name="savings goals goals with compound-growth projections: see what monthly saving plus interest really builds." data-family="Money">
+ <div class="swatch" style="background:linear-gradient(135deg,#047857,#f59e0b)"><span>🎯</span></div>
+ <div class="body"><div class="fam">Money · #29</div><h2>Savings Goals</h2>
+ <p>Goals with compound-growth projections: see what monthly saving plus interest really builds.</p><p class="tool">Studio: Compound growth projector</p>
+ <a class="open" href="apps/29-savings-goals.html">Open app →</a></div></article>
+<article class="card" data-name="debt payoff planner avalanche vs snowball, simulated month by month, so extra payments land where they save most." data-family="Money">
+ <div class="swatch" style="background:linear-gradient(135deg,#991b1b,#f97316)"><span>🧯</span></div>
+ <div class="body"><div class="fam">Money · #30</div><h2>Debt Payoff Planner</h2>
+ <p>Avalanche vs snowball, simulated month by month, so extra payments land where they save most.</p><p class="tool">Studio: Payoff simulator</p>
+ <a class="open" href="apps/30-debt-payoff.html">Open app →</a></div></article>
+<article class="card" data-name="rent & bills split split rent by room size and bills by presence — fair, documented, drama-free." data-family="Money">
+ <div class="swatch" style="background:linear-gradient(135deg,#0e7490,#84cc16)"><span>🏠</span></div>
+ <div class="body"><div class="fam">Money · #31</div><h2>Rent & Bills Split</h2>
+ <p>Split rent by room size and bills by presence — fair, documented, drama-free.</p><p class="tool">Studio: Proportional rent split</p>
+ <a class="open" href="apps/31-rent-split.html">Open app →</a></div></article>
+<article class="card" data-name="plant care watering rhythms by plant and light, with thirst alerts before the droop." data-family="Home">
+ <div class="swatch" style="background:linear-gradient(135deg,#15803d,#a3e635)"><span>🪴</span></div>
+ <div class="body"><div class="fam">Home · #32</div><h2>Plant Care</h2>
+ <p>Watering rhythms by plant and light, with thirst alerts before the droop.</p><p class="tool">Studio: Watering adjuster</p>
+ <a class="open" href="apps/32-plant-care.html">Open app →</a></div></article>
+<article class="card" data-name="pet care log feeding, walks, vet visits and weight — your pet's care history in one private place." data-family="Family">
+ <div class="swatch" style="background:linear-gradient(135deg,#b45309,#f472b6)"><span>🐾</span></div>
+ <div class="body"><div class="fam">Family · #33</div><h2>Pet Care Log</h2>
+ <p>Feeding, walks, vet visits and weight — your pet's care history in one private place.</p><p class="tool">Studio: Food portion estimator</p>
+ <a class="open" href="apps/33-pet-care.html">Open app →</a></div></article>
+<article class="card" data-name="car maintenance mileage-based service intervals, tyre and fluid checks, and cost-per-kilometre honesty." data-family="Transport">
+ <div class="swatch" style="background:linear-gradient(135deg,#1e3a8a,#38bdf8)"><span>🚗</span></div>
+ <div class="body"><div class="fam">Transport · #34</div><h2>Car Maintenance</h2>
+ <p>Mileage-based service intervals, tyre and fluid checks, and cost-per-kilometre honesty.</p><p class="tool">Studio: Next service countdown</p>
+ <a class="open" href="apps/34-car-maintenance.html">Open app →</a></div></article>
+<article class="card" data-name="bike care chain, brakes, tyres: kilometre-based care that keeps every ride quiet and safe." data-family="Transport">
+ <div class="swatch" style="background:linear-gradient(135deg,#065f46,#facc15)"><span>🚴</span></div>
+ <div class="body"><div class="fam">Transport · #35</div><h2>Bike Care</h2>
+ <p>Chain, brakes, tyres: kilometre-based care that keeps every ride quiet and safe.</p><p class="tool">Studio: Chain wear planner</p>
+ <a class="open" href="apps/35-bike-care.html">Open app →</a></div></article>
+<article class="card" data-name="capsule wardrobe cost-per-wear truth for every piece, outfit counts, and a calmer closet." data-family="Home">
+ <div class="swatch" style="background:linear-gradient(135deg,#701a75,#fb7185)"><span>👕</span></div>
+ <div class="body"><div class="fam">Home · #36</div><h2>Capsule Wardrobe</h2>
+ <p>Cost-per-wear truth for every piece, outfit counts, and a calmer closet.</p><p class="tool">Studio: Outfit combination counter</p>
+ <a class="open" href="apps/36-wardrobe-capsule.html">Open app →</a></div></article>
+<article class="card" data-name="reading tracker books, pages per day and finish-date forecasts — a reading life you can see." data-family="Learning">
+ <div class="swatch" style="background:linear-gradient(135deg,#78350f,#d97706)"><span>📚</span></div>
+ <div class="body"><div class="fam">Learning · #37</div><h2>Reading Tracker</h2>
+ <p>Books, pages per day and finish-date forecasts — a reading life you can see.</p><p class="tool">Studio: Finish-date forecaster</p>
+ <a class="open" href="apps/37-reading-tracker.html">Open app →</a></div></article>
+<article class="card" data-name="flashcards srs spaced repetition with a real sm-2 scheduler: review less, remember more, offline." data-family="Learning">
+ <div class="swatch" style="background:linear-gradient(135deg,#155e75,#f59e0b)"><span>🃏</span></div>
+ <div class="body"><div class="fam">Learning · #38</div><h2>Flashcards SRS</h2>
+ <p>Spaced repetition with a real SM-2 scheduler: review less, remember more, offline.</p><p class="tool">Studio: SM-2 review grader</p>
+ <a class="open" href="apps/38-flashcards-srs.html">Open app →</a></div></article>
+<article class="card" data-name="screen time budget a weekly attention budget: where the hours go, and what one reclaimed hour a day buys back." data-family="Digital life">
+ <div class="swatch" style="background:linear-gradient(135deg,#3730a3,#22d3ee)"><span>📱</span></div>
+ <div class="body"><div class="fam">Digital life · #39</div><h2>Screen Time Budget</h2>
+ <p>A weekly attention budget: where the hours go, and what one reclaimed hour a day buys back.</p><p class="tool">Studio: Reclaimed-time calculator</p>
+ <a class="open" href="apps/39-screen-time.html">Open app →</a></div></article>
+<article class="card" data-name="emergency kit & home inventory 72-hour kit checklist plus insured-value inventory, with expiry radar for batteries and food." data-family="Home">
+ <div class="swatch" style="background:linear-gradient(135deg,#7f1d1d,#f59e0b)"><span>🧰</span></div>
+ <div class="body"><div class="fam">Home · #40</div><h2>Emergency Kit & Home Inventory</h2>
+ <p>72-hour kit checklist plus insured-value inventory, with expiry radar for batteries and food.</p><p class="tool">Studio: 72-hour readiness score</p>
+ <a class="open" href="apps/40-emergency-kit.html">Open app →</a></div></article>
+<article class="card" data-name="moving planner boxes, budgets, address changes and a countdown that keeps moving day boring (in a good way)." data-family="Home">
+ <div class="swatch" style="background:linear-gradient(135deg,#9a3412,#0ea5e9)"><span>📦</span></div>
+ <div class="body"><div class="fam">Home · #41</div><h2>Moving Planner</h2>
+ <p>Boxes, budgets, address changes and a countdown that keeps moving day boring (in a good way).</p><p class="tool">Studio: Box estimator</p>
+ <a class="open" href="apps/41-moving-planner.html">Open app →</a></div></article>
+<article class="card" data-name="appointment prep arrive prepared: questions to ask, documents to bring, and travel buffers that actually work." data-family="Productivity">
+ <div class="swatch" style="background:linear-gradient(135deg,#065f46,#38bdf8)"><span>🗓️</span></div>
+ <div class="body"><div class="fam">Productivity · #42</div><h2>Appointment Prep</h2>
+ <p>Arrive prepared: questions to ask, documents to bring, and travel buffers that actually work.</p><p class="tool">Studio: Leave-home calculator</p>
+ <a class="open" href="apps/42-appointment-prep.html">Open app →</a></div></article>
+<article class="card" data-name="study planner subjects, spaced sessions and exam countdowns with a realistic weekly load check." data-family="Learning">
+ <div class="swatch" style="background:linear-gradient(135deg,#1e40af,#f59e0b)"><span>🎓</span></div>
+ <div class="body"><div class="fam">Learning · #43</div><h2>Study Planner</h2>
+ <p>Subjects, spaced sessions and exam countdowns with a realistic weekly load check.</p><p class="tool">Studio: Weekly load balancer</p>
+ <a class="open" href="apps/43-study-planner.html">Open app →</a></div></article>
+<article class="card" data-name="168-hour time budget your week has 168 hours. allocate them on purpose and find the unclaimed ones." data-family="Productivity">
+ <div class="swatch" style="background:linear-gradient(135deg,#44403c,#f59e0b)"><span>🕰️</span></div>
+ <div class="body"><div class="fam">Productivity · #44</div><h2>168-Hour Time Budget</h2>
+ <p>Your week has 168 hours. Allocate them on purpose and find the unclaimed ones.</p><p class="tool">Studio: Where did the week go?</p>
+ <a class="open" href="apps/44-time-budget.html">Open app →</a></div></article></div>
+<p class="empty" id="empty">No app matches — try another word.</p>
+<footer>Health-related apps are journals/reminders only, never diagnosis or medical advice.
+Weather live mode uses the free Open-Meteo API (no key, non-commercial free tier) only when you ask; manual mode works offline.
+Password Vault encrypts locally with WebCrypto (AES-256-GCM). MIT licence — use, copy, remix freely.</footer>
+</div><script>
+const q=document.querySelector('#q'),fam=document.querySelector('#fam');
+function apply(){const s=q.value.toLowerCase();let n=0;
+ document.querySelectorAll('.card').forEach(c=>{const ok=(!s||c.dataset.name.includes(s))&&(fam.value==='All families'||c.dataset.family===fam.value);
+ c.style.display=ok?'':'none';if(ok)n++});
+ document.querySelector('#count').textContent=n+' app(s)';
+ document.querySelector('#empty').style.display=n?'none':'block'}
+q.addEventListener('input',apply);fam.addEventListener('change',apply);apply();
+</script></body></html>
