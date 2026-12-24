@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Local Password Vault: WebCrypto PBKDF2 + AES-GCM, zero network. MIT."""
+"""Local Password Vault: WebCrypto PBKDF2 + AES-GCM, zero network."""
 from core_template import CSS, PATTERNS
 import json
 
@@ -143,7 +143,7 @@ Returning? Enter the same password. There is <b>no recovery</b> — by design, n
 </div></div></div>
 <footer>How it works: PBKDF2-SHA256 (210,000 iterations) derives an AES-256-GCM key from your master password;
 only ciphertext is stored in localStorage. Honest limits: anyone with your unlocked device/browser profile can attack the vault;
-a weak master password can be brute-forced offline; export the encrypted file as backup. MIT licence.</footer>
+a weak master password can be brute-forced offline; export the encrypted file as backup.</footer>
 </main></div>
 <script>window.APP_CONFIG={json.dumps(cfg,ensure_ascii=False)};</script>
 <script id="app-core">{VAULT_CORE}</script>

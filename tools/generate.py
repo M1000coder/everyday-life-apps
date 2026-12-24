@@ -39,7 +39,7 @@ fam_opts = "".join(f"<option>{f}</option>" for f in families)
 index = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wave 1 — Everyday Life Apps ({len(manifest)} free offline apps)</title>
-<meta name="description" content="{len(manifest)} free, private, offline everyday-life apps. One HTML file each, MIT licence.">
+<meta name="description" content="{len(manifest)} free, private, offline everyday-life apps. One HTML file each.">
 <style>
 *{{box-sizing:border-box}}body{{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f6f4ef;color:#1c1e26}}
 .wrap{{max-width:1180px;margin:0 auto;padding:28px 16px 64px}}
@@ -58,7 +58,7 @@ h2{{margin:0;font-size:1.15rem}}p{{margin:0;color:#454a5c}}.tool{{font-size:.86r
 .empty{{display:none;text-align:center;color:#5d6274;padding:40px}}
 footer{{color:#5d6274;margin-top:36px;font-size:.92rem}}
 </style></head><body><div class="wrap">
-<div style="font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;color:#0f766e">Free · Offline · Private · MIT</div>
+<div style="font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;color:#0f766e">Free · Offline · Private</div>
 <h1>Wave 1 — Everyday Life</h1>
 <p class="sub">{len(manifest)} standalone apps for money, food, health, home, family, transport and learning.
 Each is a single HTML file: open it from disk (<code>file://</code>), no account, no tracking, your data stays in your browser.
@@ -71,7 +71,7 @@ Export JSON from any app as a backup.</p>
 <p class="empty" id="empty">No app matches — try another word.</p>
 <footer>Health-related apps are journals/reminders only, never diagnosis or medical advice.
 Weather live mode uses the free Open-Meteo API (no key, non-commercial free tier) only when you ask; manual mode works offline.
-Password Vault encrypts locally with WebCrypto (AES-256-GCM). MIT licence — use, copy, remix freely.</footer>
+Password Vault encrypts locally with WebCrypto (AES-256-GCM). Free to use, copy, remix.</footer>
 </div><script>
 const q=document.querySelector('#q'),fam=document.querySelector('#fam');
 function apply(){{const s=q.value.toLowerCase();let n=0;
@@ -116,7 +116,7 @@ in [`apps/`](apps/) — no build step, no account, no tracking, no paid dependen
 Open [`index.html`](index.html) to browse/search the catalogue, or open any app file directly
 (double-click works: everything runs from `file://`).
 
-**Licence: MIT** — use, copy, modify and share freely.
+Free to use, copy, modify and share.
 
 ## What every app gives you
 
@@ -173,14 +173,14 @@ index.html          searchable catalogue
 apps/               the standalone apps (01-*.html …)
 manifest.json       machine-readable catalogue
 contact-sheet.svg   identity previews
-tools/              generator + app definitions + tests (MIT)
+tools/              generator + app definitions + tests
 TEST_REPORT.md      latest automated test run
 ```
 """)
 with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8") as f:
     f.write("\n".join(lines))
 with open(os.path.join(ROOT, "LICENSE"), "w", encoding="utf-8") as f:
-    f.write("MIT License\n\nCopyright (c) 2026 Wave 1 contributors\n\nPermission is hereby granted, free of charge, "
+    f.write("MIT License\n\nCopyright (c) 2026 M1000coder\n\nPermission is hereby granted, free of charge, "
             "to any person obtaining a copy of this software and associated documentation files (the \"Software\"), "
             "to deal in the Software without restriction, including without limitation the rights to use, copy, "
             "modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit "

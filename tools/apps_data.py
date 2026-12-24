@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""40 Wave-1 life apps: specific config, demo data, metric and studio tool each. MIT, anonymised."""
+"""40 Wave-1 life apps: specific config, demo data, metric and studio tool each. Anonymised."""
 def A(**kw):
     kw.setdefault("statuses",["Active","Planned","Paused"])
     kw.setdefault("view","cards"); kw.setdefault("chart","bars"); kw.setdefault("pattern","dots")

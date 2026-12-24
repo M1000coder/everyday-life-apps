@@ -5,7 +5,7 @@ in [`apps/`](apps/) — no build step, no account, no tracking, no paid dependen
 Open [`index.html`](index.html) to browse/search the catalogue, or open any app file directly
 (double-click works: everything runs from `file://`).
 
-**Licence: MIT** — use, copy, modify and share freely.
+Free to use, copy, modify and share.
 
 ## What every app gives you
 
@@ -104,6 +104,6 @@ index.html          searchable catalogue
 apps/               the standalone apps (01-*.html …)
 manifest.json       machine-readable catalogue
 contact-sheet.svg   identity previews
-tools/              generator + app definitions + tests (MIT)
+tools/              generator + app definitions + tests
 TEST_REPORT.md      latest automated test run
 ```

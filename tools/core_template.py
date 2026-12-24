@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Shared, dependency-free core for Wave 1 life apps. MIT."""
+"""Shared, dependency-free core for Wave 1 life apps."""
 import json
 
 CSS = r"""
@@ -253,7 +253,7 @@ def render_app(cfg):
 <button class="btn primary" id="toolBtn" style="margin-top:14px">{cfg['tool']['button']}</button>
 <div class="result" id="toolResult" aria-live="polite">Fill the fields and run the calculation.</div></section>
 </div></div>
-<footer>{cfg['name']} runs 100% locally: no account, no tracking, no network needed. Data is stored only in this browser (localStorage) — export JSON regularly as a backup. {cfg.get('disclaimer','')} MIT licence.</footer>
+<footer>{cfg['name']} runs 100% locally: no account, no tracking, no network needed. Data is stored only in this browser (localStorage) — export JSON regularly as a backup. {cfg.get('disclaimer','')}</footer>
 </main></div>
 <div class="toast" id="toast" role="status"></div>
 <script>window.APP_CONFIG={cfg_json};</script>
